@@ -1,1 +1,2 @@
-# Mirror_Mind
+# Mirror_Mind  
+MirrorMind is a healthcare awareness platform designed to reduce the fear and anxiety that prevent people from seeking timely medical care. Through an intuitive interface, emotion-based interactions, inspiring stories, and awareness-driven content, it encourages users to take the first step toward better health. Built using HTML, CSS, and JavaScript, the project focuses on creating a simple, engaging, and user-friendly experience that promotes early healthcare decisions.
